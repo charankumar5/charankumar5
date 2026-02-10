@@ -8,11 +8,9 @@
 </div>
 
 
-
-
 ###
 
-<div align="center">
+<!-- <div align="center">
   <a href="https://linkedin.com/in/poreddy-charan" target="_blank">
     <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&color=0077B5&logoColor=white&style=for-the-badge" height="25" />
   </a>
@@ -23,7 +21,7 @@
   <img src="https://img.shields.io/static/v1?message=StepStone&logo=stepstone&color=FF6600&logoColor=white&style=for-the-badge" height="25" />
 </a> -->
 
-</div>
+<!-- </div> -->
 
 ###
 
@@ -40,6 +38,7 @@
 </p>
 
 
+---
 
 ###
 
@@ -56,6 +55,8 @@ I'm a <strong>DevOps Engineer with 4 years of experience</strong>, including <st
 - ⚡ Exploring <strong>platform engineering</strong> and <strong>reliability best practices</strong> 
 </p>
 
+---
+
 ###
 
 <h3 align="left">🧩 Core Skills</h3>
@@ -69,6 +70,8 @@ I'm a <strong>DevOps Engineer with 4 years of experience</strong>, including <st
 • Linux System Administration<br>
 • Python & Bash Automation
 </p>
+
+---
 
 ###
 
@@ -94,14 +97,50 @@ I'm a <strong>DevOps Engineer with 4 years of experience</strong>, including <st
 <p><strong>🧑‍💻 Programming & Scripting</strong></p>
 <img src="https://skillicons.dev/icons?i=python,bash,git&theme=light" />
 
+---
+
 ###
 
 <h3 align="left">🔥 GitHub Stats</h3>
+
+<h3 align="center">🚀 Building reliable platforms, one pipeline at a time</h3>
 
 <div align="center">
   <img src="https://streak-stats.demolab.com?user=charankumar5&theme=default&hide_border=true" height="200" />
 </div>
 
+---
+
 ###
 
-<h3 align="center">🚀 Building reliable platforms, one pipeline at a time</h3>
+## 📈 Activity Graph
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=charankumar5&theme=tokyo-night&hide_border=true" alt="Activity Graph">
+</div>
+
+---
+
+## 🌐 Connect With Me
+
+<div align="center">
+  <a href="https://www.linkedin.com/in/poreddy-charan/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin&logoColor=white" height="30" />
+  </a>
+  <span>&nbsp;&nbsp;</span>
+  <a href="https://www.xing.com/profile/CharanKumarReddy_Poreddy/web_profile">
+    <img src="https://img.shields.io/static/v1?message=Xing&logo=xing&color=006567&logoColor=white&style=for-the-badge" height="30" />
+  </a>
+  <span>&nbsp;&nbsp;</span>
+  <a href="mailto:kumar.charanporeddy@gmail.com">
+    <img src="https://img.shields.io/static/v1?message=Email&logo=gmail&color=EA4335&logoColor=white&style=for-the-badge" height="30" />
+  </a>
+</div>
+
+---
+
+<div align="center">
+  <img src="https://img.shields.io/badge/⚙️+Automate+everything,☁️+Observe+everything,📊+Learn+constantly-FAF3E1?style=for-the-badge&logo=appveyor&logoColor=000000" alt="Motto Badge"/>
+</div>
+
+
+
