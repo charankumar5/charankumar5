@@ -1,46 +1,26 @@
-<!-- Light pastel header -->
+<!-- ===================== Header Section ===================== -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=FAF3E1&height=180&section=header" />
-</div>
+
+  <!-- Animated Capsule Waving -->
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=FAF3E1&height=180&section=header&text=Hey%20There!%20👋&fontSize=50&fontColor=000000&animation=twinkling&rotate=0" />
 
 <div align="center">
   <img height="120" src="https://camo.githubusercontent.com/d972b3fdd96f5bcda3cb22db4be78c78db577b6a4aa58d779523cc1f598f1e8d/68747470733a2f2f63646e2e6472696262626c652e636f6d2f75736572732f3733303730332f73637265656e73686f74732f363538313234332f6176656e746f2e676966" alt="DevOps GIF" />
 </div>
 
-
-###
-
-<!-- <div align="center">
-  <a href="https://linkedin.com/in/poreddy-charan" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&color=0077B5&logoColor=white&style=for-the-badge" height="25" />
-  </a>
-<a href="https://www.xing.com/profile/CharanKumarReddy_Poreddy/web_profiles" target="_blank">
-  <img src="https://img.shields.io/static/v1?message=Xing&logo=xing&color=006567&logoColor=white&style=for-the-badge" height="25" />
-</a>
-<!-- <a href="https://www.stepstone.com/profile/your-profile" target="_blank">
-  <img src="https://img.shields.io/static/v1?message=StepStone&logo=stepstone&color=FF6600&logoColor=white&style=for-the-badge" height="25" />
-</a> -->
-
-<!-- </div> -->
-
-###
-
 <div align="center">
   <img src="https://visitor-badge.laobi.icu/badge?page_id=charankumar5.charankumar5&color=FAF3E1" />
 </div>
 
-###
-
-<h1 align="center">Hey there 👋</h1>
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1200&color=FFFFFF&center=true&vCenter=true&width=1000&lines=DevOps+Engineer+%7C+Platform+%26+Cloud+Infrastructure" />
-</p>
-
+  <!-- Animated Typing Title -->
+  <p>
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=28&pause=1000&color=00FF00&center=true&vCenter=true&width=900&lines=DevOps+Engineer+%7C+Platform+%26+Cloud+Infrastructure" alt="DevOps Title Animation" />
+  </p>
+  <!-- DevOps GIF -->
+  <img height="120" src="https://raw.githubusercontent.com/rudrabarad/Gifs/main/100.gif" alt="DevOps GIF" />
+</div>
 
 ---
-
-###
 
 <h3 align="left">👩‍💻 About Me</h3>
 
