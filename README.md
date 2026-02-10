@@ -83,20 +83,34 @@ I'm a <strong>DevOps Engineer with 4 years of experience</strong>, including <st
 
 <h3 align="left">🔥 GitHub Stats</h3>
 
-<h3 align="center">🚀 Building reliable platforms, one pipeline at a time</h3>
-
 <div align="center">
   <img src="https://streak-stats.demolab.com?user=charankumar5&theme=default&hide_border=true" height="200" />
 </div>
 
+<h3 align="center">🚀 Building reliable platforms, one pipeline at a time</h3>
+
 ---
 
-###
+## 📈 My GitHub Activity
 
-## 📈 Activity Graph
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=charankumar5&theme=tokyo-night&hide_border=true" alt="Activity Graph">
+
+  <!-- Activity Graph with rounded corners, shadow, and wider width -->
+  <img 
+    src="https://github-readme-activity-graph.vercel.app/graph?username=charankumar5&theme=tokyo-night&hide_border=true&area=true&custom_title=GitHub+Contribution+Graph" 
+    alt="GitHub Activity Graph" 
+    style="border-radius: 10px; box-shadow: 0 4px 12px rgba(0,0,0,0.3); max-width: 90%;"
+  />
+
+  <p style="font-size: 14px; color: #888; margin-top: 5px;">
+    Keeping the streak alive, one commit at a time! 💻
+  </p>
+
 </div>
+
+<!-- <div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=charankumar5&theme=tokyo-night&hide_border=true" alt="Activity Graph">
+</div> -->
 
 ---
 
